@@ -1,5 +1,5 @@
 
-# Ingessi ai musei gestiti da ASM Costruire Insieme
+# Ingressi ai musei gestiti da ASM Costruire Insieme
 
 ## Descrizione
 
