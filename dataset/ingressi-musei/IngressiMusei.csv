@@ -1,0 +1,73 @@
+Anno;Museo;TipologiaBiglietto;NumeroIngressi
+2022;sale d'arte;interi;157
+2022;sale d'arte;ridotti;103
+2022;sale d'arte;gratuiti;1092
+2022;sale d'arte;abbonamenti;49
+2022;sale d'arte;scuole ed eventi;58
+2022;sale d'arte;ingressi totali;1459
+2022;palazzo cuttica;interi;702
+2022;palazzo cuttica;ridotti;464
+2022;palazzo cuttica;gratuiti;1276
+2022;palazzo cuttica;abbonamenti;231
+2022;palazzo cuttica;scuole ed eventi;316
+2022;palazzo cuttica;ingressi totali;2989
+2022;marengo museum;interi;479
+2022;marengo museum;ridotti;443
+2022;marengo museum;gratuiti;560
+2022;marengo museum;abbonamenti;95
+2022;marengo museum;scuole ed eventi;301
+2022;marengo museum;ingressi totali;1878
+2022;teatro delle scienze;interi;5
+2022;teatro delle scienze;ridotti;8
+2022;teatro delle scienze;gratuiti;0
+2022;teatro delle scienze;abbonamenti;0
+2022;teatro delle scienze;scuole ed eventi;42
+2022;teatro delle scienze;ingressi totali;55
+2023;sale d'arte;interi;752
+2023;sale d'arte;ridotti;731
+2023;sale d'arte;gratuiti;1768
+2023;sale d'arte;abbonamenti;277
+2023;sale d'arte;scuole ed eventi;226
+2023;sale d'arte;ingressi totali;3754
+2023;palazzo cuttica;interi;116
+2023;palazzo cuttica;ridotti;90
+2023;palazzo cuttica;gratuiti;214
+2023;palazzo cuttica;abbonamenti;42
+2023;palazzo cuttica;scuole ed eventi;35
+2023;palazzo cuttica;ingressi totali;497
+2023;marengo museum;interi;433
+2023;marengo museum;ridotti;324
+2023;marengo museum;gratuiti;135
+2023;marengo museum;abbonamenti;120
+2023;marengo museum;scuole ed eventi;35
+2023;marengo museum;ingressi totali;1047
+2023;teatro delle scienze;interi;86
+2023;teatro delle scienze;ridotti;617
+2023;teatro delle scienze;gratuiti;579
+2023;teatro delle scienze;abbonamenti;27
+2023;teatro delle scienze;scuole ed eventi;879
+2023;teatro delle scienze;ingressi totali;2188
+2024;sale d'arte;interi;677
+2024;sale d'arte;ridotti;391
+2024;sale d'arte;gratuiti;793
+2024;sale d'arte;abbonamenti;241
+2024;sale d'arte;scuole ed eventi;200
+2024;sale d'arte;ingressi totali;2302
+2024;palazzo cuttica;interi;543
+2024;palazzo cuttica;ridotti;474
+2024;palazzo cuttica;gratuiti;1959
+2024;palazzo cuttica;abbonamenti;226
+2024;palazzo cuttica;scuole ed eventi;139
+2024;palazzo cuttica;ingressi totali;3341
+2024;marengo museum;interi;593
+2024;marengo museum;ridotti;696
+2024;marengo museum;gratuiti;352
+2024;marengo museum;abbonamenti;339
+2024;marengo museum;scuole ed eventi;122
+2024;marengo museum;ingressi totali;2102
+2024;teatro delle scienze;interi;191
+2024;teatro delle scienze;ridotti;576
+2024;teatro delle scienze;gratuiti;698
+2024;teatro delle scienze;abbonamenti;58
+2024;teatro delle scienze;scuole ed eventi;1689
+2024;teatro delle scienze;ingressi totali;3212
