@@ -167,7 +167,7 @@
   <dcatapit:Distribution rdf:about="https://github.com/ASMCostruireInsieme/open-data/eventi/csv2">
     <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/ASMCostruireInsieme/open-data/refs/heads/main/dataset/eventi/Eventi.csv"/>
     <dct:license>
-      <dcatapit:LicenseDocument rdf:about="">
+      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
         <rdf:type rdf:resource="dct:LicenseDocument"/>
         <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
         <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
@@ -182,7 +182,7 @@
   <dcatapit:Distribution rdf:about="https://github.com/ASMCostruireInsieme/open-data/ingressi-musei/csv3">
     <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/ASMCostruireInsieme/open-data/refs/heads/main/dataset/ingressi-musei/IngressiMusei.csv"/>
     <dct:license>
-      <dcatapit:LicenseDocument rdf:about="">
+      <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
         <rdf:type rdf:resource="dct:LicenseDocument"/>
         <dct:type rdf:resource="http://purl.org/adms/licencetype/Attribution"/>
         <foaf:name>Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)</foaf:name>
@@ -195,7 +195,7 @@
     <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
   </dcatapit:Distribution>
   <dcatapit:Distribution rdf:about="https://github.com/ASMCostruireInsieme/open-data/presenze-bianconiglio/csv4">
-    <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/ASMCostruireInsieme/open-data/refs/heads/main/dataset/ingressi-musei/PresenzeBianconiglio.csv"/>
+    <dcat:accessURL rdf:resource="https://raw.githubusercontent.com/ASMCostruireInsieme/open-data/refs/heads/main/dataset/presenze-bianconiglio/PresenzeBianconiglio.csv"/>
     <dct:license>
       <dcatapit:LicenseDocument rdf:about="https://creativecommons.org/licenses/by/4.0/">
         <rdf:type rdf:resource="dct:LicenseDocument"/>
